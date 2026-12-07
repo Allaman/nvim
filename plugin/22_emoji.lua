@@ -1,12 +1,9 @@
 local util = require("config.util")
 
-local emoji_path = util.pack("allaman/emoji.nvim", { dev = true })
-  or vim.pack.get({ "emoji.nvim" }, { info = false })[1].path
+util.pack("allaman/emoji.nvim", { dev = true })
 
 require("emoji").setup({
   enable_cmp_integration = true,
-
-  plugin_path = vim.fs.dirname(emoji_path),
 })
 
 local blink = require("config.blink")
