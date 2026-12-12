@@ -25,6 +25,7 @@ vim.lsp.enable({
   "dockerls",
   "gopls",
   "harper_ls",
+  "kustomize_ls",
   "lua_ls",
   "pyright",
   "terraformls",
