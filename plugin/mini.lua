@@ -59,6 +59,12 @@ miniclue.setup({
   },
 })
 
+-- mini.clue only maps triggers in listed buffers; the dashboard is unlisted
+vim.api.nvim_create_autocmd("User", {
+  pattern = "SnacksDashboardOpened",
+  callback = function() miniclue.ensure_buf_triggers() end,
+})
+
 vim.pack.add({ gh("nvim-mini/mini.surround") })
 require("mini.surround").setup({
   -- Number of lines within which surrounding is searched
