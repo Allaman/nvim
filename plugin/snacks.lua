@@ -171,8 +171,7 @@ end
 map("n", "<leader>uZ", function() Snacks.zen() end, { desc = "Toggle Zen Mode" })
 map("n", "<leader>uz", function() Snacks.zen.zoom() end, { desc = "Toggle Zoom" })
 
--- map("n", "<leader>nd", function() Snacks.notifier.hide() end, { desc = "Dismiss All Notifications" })
--- map("n", "<leader>nN", function() Snacks.picker.notifications() end, { desc = "Notification History" })
+map("n", "<leader>uN", function() Snacks.notifier.show_history() end, { desc = "Notification History" })
 
 map("n", "<leader>bd", function() Snacks.bufdelete() end, { desc = "Delete Buffer" })
 map("n", "<leader>bD", function() Snacks.bufdelete.other() end, { desc = "Close all but the current buffer" })
