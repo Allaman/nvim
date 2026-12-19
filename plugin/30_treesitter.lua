@@ -67,10 +67,8 @@ vim.api.nvim_create_autocmd("FileType", {
     end
 
     -- Indentation
-    vim.bo[event.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
-
-    -- Folds
-    vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
-    vim.wo.foldmethod = "expr"
+    vim.bo[event.buf].indentexpr = function()
+      return require("nvim-treesitter").indentexpr()
+    end
   end,
 })
