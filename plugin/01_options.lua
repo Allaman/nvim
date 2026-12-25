@@ -1,5 +1,10 @@
 local o = vim.opt
 
+-- NOTE: Enable UI2 (experimental) - I don't like it
+-- require("vim._core.ui2").enable({})
+-- o.cmdheight = 0
+-- o.messagesopt = "wait:0,history:500,progress:c,pager:<CR>,timeout:4000" -- wait:0 replaces hit-enter (one of them is required)
+
 vim.g.autoformat = true -- global var for toggling autoformat
 o.packlockfile = "~/.nvim-pack-lock.json"
 
