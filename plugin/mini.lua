@@ -71,6 +71,9 @@ require("mini.surround").setup({
   n_lines = 50,
 })
 
+vim.pack.add({ gh("nvim-mini/mini.tabline") })
+require("mini.tabline").setup({})
+
 vim.pack.add({ gh("nvim-mini/mini.align") })
 require("mini.align").setup({})
 
